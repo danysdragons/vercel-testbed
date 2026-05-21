@@ -1,4 +1,5 @@
 import { connection } from "next/server";
+import { OpenAISummaryWidget } from "./openai-summary-widget";
 import { getTestbedStatus } from "@/lib/testbed";
 
 const checks = [
@@ -66,6 +67,8 @@ export default async function Home() {
                 </article>
               ))}
             </div>
+
+            <OpenAISummaryWidget />
           </section>
 
           <aside className="rounded-lg border border-[#d8d0c3] bg-[#fffaf2] p-6 shadow-sm">
